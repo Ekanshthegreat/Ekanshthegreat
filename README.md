@@ -240,23 +240,6 @@ Some of the hardware rabbit holes live on **[Hackaday →](https://hackaday.io/e
 
 <br>
 
-## `$ git log --stat`
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Ekanshthegreat/Ekanshthegreat/master/metrics.png" width="92%" alt="Ekansh's GitHub activity" />
-
-<br><br>
-
-![visitors](https://vbr.nathanchung.dev/badge?page_id=Ekanshthegreat.Ekanshthegreat&color=00cf00)
-
-</div>
-
-<br>
-
----
-
-<div align="center">
 
 ### `build → break → understand → rebuild`
 
